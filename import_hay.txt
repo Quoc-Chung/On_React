@@ -1,0 +1,70 @@
+1. Vấn đề khi không dùng index
+Ví dụ App.jsx của bạn phải import rất nhiều: 
+
+
+import Header from './components/Header'
+import Footer from './components/Footer'
+import Home from './pages/Home'
+import About from './pages/About'
+import Contact from './pages/Contact'
+
+Cách người ta làm (Barrel file – index.js)
+
+src
+ ├── components
+ │     ├── Header.jsx
+ │     ├── Footer.jsx
+ │     └── index.js
+ │
+ ├── pages
+ │     ├── Home.jsx
+ │     ├── About.jsx
+ │     └── index.js
+
+export { default as Header } from './Header'
+export { default as Footer } from './Footer'
+
+export { default as Home } from './Home'
+export { default as About } from './About'
+
+import { Header, Footer } from './components'
+import { Home, About } from './pages'
+
+
+
+components/
+│
+├── Header.jsx      (export default)
+├── Footer.jsx      (export default)
+└── index.js        (export { Header, Footer })
+
+
+
+src/
+│
+├── components/
+│   ├── Header.jsx
+│   ├── Footer.jsx
+│   └── index.js
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Login.jsx
+│   ├── Register.jsx
+│   └── index.js
+│
+├── layouts/
+│   ├── MainLayout.jsx
+│   └── index.js
+│
+├── App.jsx
+
+
+- Công thức tổng quát ở đây là  : export {default as  ten_component} from './ten_component. 
+
+- export { default as TenComponent } from './TenComponent' 
+
+export { default as Header } from './Header'
+export { default as Footer } from './Footer'
+export { default as Button } from './Button'
+export { default as Card } from './Card'

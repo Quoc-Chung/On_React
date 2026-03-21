@@ -1,0 +1,6 @@
+- Mình bắt buộc phải dùng thư viện khác để định tuyến trang, điều hướng giữa các trang khác nhau mà không cần phải load lại 
+cái trang web đấy. 
+
+- Nó sẽ làm ứng dụng web nhanh hơn, mượt hơn, đây là phần trong react router. 
+
+- 
