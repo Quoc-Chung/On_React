@@ -1,0 +1,16 @@
+User login → Server trả về token + role
+→ Lưu token vào localStorage
+→ Lưu user vào Redux
+→ Khi vào route → kiểm tra token + role
+→ Nếu không có → chuyển về login
+================================================== 
+
+- Khi học react router thì bạn cần nhớ: 
+
+Hook	          Dùng để
+useNavigate	      Chuyển trang
+useParams	      Lấy id
+useSearchParam    
+useLocation     	Lấy query
+Outlet	          Layout
+Link	          Link trang

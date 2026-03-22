@@ -1,0 +1,23 @@
+Remove-Item -Recurse -Force node_modules/.vite
+Remove-Item -Recurse -Force node_modules/.tmp
+
+
+rm -r -fo node_modules/.vite
+rm -r -fo node_modules/.tmp
+
+
+------------------------------------------------------ 
+- xóa cache đi và làm lại như sau: 
+
+Bước 3 — Xóa cache + restart TS Server
+
+Trong VSCode:
+
+Ctrl + Shift + P
+→ TypeScript: Restart TS Server
+
+---------------------------------------------  
+- Link được dùng để  hiển thị dữ liệu trong trang web hiện tại của chúng ta. 
+
+- Nó ở bên trong có to thì làm như nào. 
+
